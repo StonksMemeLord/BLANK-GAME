@@ -1,0 +1,1 @@
+change_sprite(spr_ball_spike_appear)
